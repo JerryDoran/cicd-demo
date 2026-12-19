@@ -20,16 +20,16 @@ jobs:
           node-version-file: .nvmrc
 
       - name: Install dependencies
-        run: pnpm ci
+        run: npm ci
 
       - name: lint checks
-        run: pnpm run lint
+        run: npm run lint
 
       - name: run typechecks
-        run: pnpm run typecheck
+        run: npm run typecheck
 
       - name: run tests
-        run: pnpm run test
+        run: npm run test
 
       - name: build application
-        run: pnpm run build
+        run: npm run build
